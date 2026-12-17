@@ -73,4 +73,4 @@ _Collab Project_
   
 ## Attendance Tracking  
 
-Please mark your attendances in [this excel sheet](https://owncloud.gwdg.de/index.php/s/zhm9Q4jrCrFlLod) the latest after each session (18:00).
+Please mark your attendances in [this excel sheet](https://filmuniversitaet.files.academiccloud.de/gf/cy8pd/695341) the latest after each session (18:00).
