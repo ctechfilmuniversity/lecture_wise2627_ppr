@@ -42,7 +42,7 @@ Anna Ferro (CTech)
 _Master's Project / CTech II Projects_    
   
 **16.12.26**  
-Aljoscha Dakic (CTech)  
+Aljoscha Dakic (CTech) - ABGESAGT WEGEN KRANKHEIT  
 _Master's Project_  
 
 Linus Käpplinger & Johannes Dietze (CTech)  
@@ -60,6 +60,9 @@ _Chapter41_
 **20.01.27**  
 Max Rüth (CTech)  
 _Master's Project / CTech II Projects_  
+  
+Ekaterina Gilyarevskaya (Animation)  
+_Entwicklung eines Videospiels im Rahmen der Bachelorarbeit_  
   
 **27.01.27**   
 3rd Semester CTech Students  
